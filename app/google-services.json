@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "123734533318",
+    "project_id": "playme-8ff06",
+    "storage_bucket": "playme-8ff06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123734533318:android:ee3da41cba07a006e963c7",
+        "android_client_info": {
+          "package_name": "sk.tuke.playme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiAdgf9bIX6_G_-Tztu3bAdIryoIHnTjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
